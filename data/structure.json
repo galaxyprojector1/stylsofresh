@@ -1,0 +1,31 @@
+{
+  "pages": [
+    {"path": "/", "name": "Accueil"},
+    {"path": "/#agence", "name": "L'agence"},
+    {"path": "/contact", "name": "Contact"},
+    {"path": "/legal/mentions-legales", "name": "Mentions légales"},
+    {"path": "/legal/cgv", "name": "CGV"},
+    {"path": "/legal/confidentialite", "name": "Politique de confidentialité"}
+  ],
+  "sections": [
+    {"class": "section-19", "name": "Hero", "description": "Section principale avec titre et CTA"},
+    {"class": "section", "name": "Secteurs", "description": "Liste des 30+ secteurs d'activité avec slider"},
+    {"class": "section-18", "name": "Performances", "description": "Section améliorer performances commerciales"},
+    {"class": "content-section", "name": "Campagnes", "description": "3 étapes: Analyse, Activation, Livraison"},
+    {"class": "section-22", "name": "Features", "description": "4 avantages clés"},
+    {"class": "works-section", "name": "Agence", "description": "Présentation de l'agence"},
+    {"class": "section-23", "name": "Partenaires", "description": "Logos des plateformes partenaires"},
+    {"class": "cta-section", "name": "CTA Final", "description": "Call to action final"},
+    {"class": "footer-subscribe section-20", "name": "Footer", "description": "Navigation et mentions légales"}
+  ],
+  "navigation": {
+    "logo": true,
+    "links": ["Accueil", "L'agence", "Contact"],
+    "cta_button": "Je commande mes Leads",
+    "whatsapp": "+33 7 59 70 03 15"
+  },
+  "footer": {
+    "copyright": "© 2025 Lead So Fresh. Tous droits réservés.",
+    "legal_links": ["Mentions légales", "CGV", "Politique de confidentialité", "Politique relative aux Cookies"]
+  }
+}

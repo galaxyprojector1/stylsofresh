@@ -1,0 +1,35 @@
+{
+  "logo": "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6b80f1399a37_Logo%201%20.svg",
+  "hero_animation": "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6b90b3399a39_animation.svg",
+  "icons": [
+    "https://cdn.prod.website-files.com/638e12329cdb6b7edf399948/638e12329cdb6bffe7399a78_61649e02abe2a12796b0cf9f_pv-02.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b7edf399948/638e12329cdb6b234f399a76_616896f5328db0421954a013_1.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b7edf399948/638e12329cdb6bc84d399a75_61649c868741e95553fff29d_house-01.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b7edf399948/638e12329cdb6bc292399a71_616897c19b10114dcc0c9f21_2.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b7edf399948/6509bd3b6453d62c16f1ff7c_Plan%20de%20travail%201.png",
+    "https://cdn.prod.website-files.com/638e12329cdb6b7edf399948/6509b2a50d50db5e1c39bd50_d.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b7edf399948/638e12329cdb6bb730399a6e_616499d78e20c572ea0e4b07_6158e75bc5ddbe344f63e060_icon-4-perk-marketing-template%255B1%255D.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b7edf399948/638e12329cdb6b0993399a74_61649a61fd636841d21890a6_6158e75bc5ddbe054163e043_icon-5-perk-marketing-template.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b7edf399948/638e12329cdb6b50f0399a77_61649982dac1464cd42f6e50_6158e75bc5ddbec45c63e04a_icon-4-service-services-marketing-template.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b7edf399948/638e12329cdb6b33a8399a70_61649a94c79f5ef87f45987f_6158e75bc5ddbe3a3963e050_icon-3-service-services-marketing-template.svg"
+  ],
+  "platforms": [
+    {"name": "YouTube", "url": "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6b47dd399a07_youtube_social_circle_red.png"},
+    {"name": "Google Ads", "url": "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6be0ad399a01_google-ads-2.png"},
+    {"name": "TikTok", "url": "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/690a0e3ebaa000bbcfc9bddc_tiktok_logo.png"},
+    {"name": "Taboola", "url": "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6b0e5d399a00_Taboola_Icon_Dark_Blue-72.png"},
+    {"name": "Facebook", "url": "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/690a224ccddfb71d59465fc7_facebook_logo.png"},
+    {"name": "Bing", "url": "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6b9c7f399a12_Plan%20de%20travail%201.png"}
+  ],
+  "illustrations": [
+    "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6b6287399a0d_60f6f588dfba4ec0c93d745e_Step%202%20Graphic%20-%2072.png",
+    "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6b50ab399a1c_Macbookpro-72.png",
+    "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6b0bb9399a23_u0V1KSppFr5k3WaIM205OchFLo4.png"
+  ],
+  "feature_icons": [
+    "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6bcc8a3999ae_Feature%20Icon%203.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6b093f3999af_Feature%20Icon%202.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/638e12329cdb6be3273999d2_Feature%20Icon%204.svg",
+    "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/6904a0107c871f4cbc631bff_partenaire%20(2).png"
+  ]
+}

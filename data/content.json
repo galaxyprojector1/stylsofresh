@@ -1,0 +1,55 @@
+{
+  "headings": [
+    {"tag": "H1", "original": "Notre métier? Vous alimenter en leads exclusifs et hautement qualifiés !", "new": "Notre métier? Vous alimenter en styles exclusifs et hautement tendances !"},
+    {"tag": "H2", "original": "Commandez vos leads dans plus de 30 secteurs d'activité", "new": "Commandez vos styles dans plus de 30 secteurs d'activité"},
+    {"tag": "H2", "original": "Améliorez vos performances commerciales avec nos leads qualifiés", "new": "Améliorez vos performances avec nos styles qualifiés"},
+    {"tag": "H2", "original": "Des campagnes pensées pour générer des leads frais et qualifiés", "new": "Des collections pensées pour générer des styles frais et qualifiés"},
+    {"tag": "H3", "original": "Analyse et ciblage", "new": "Analyse et ciblage"},
+    {"tag": "H3", "original": "Activation des leviers d'acquisition digitaux", "new": "Activation des leviers d'acquisition digitaux"},
+    {"tag": "H3", "original": "Livraison de leads frais", "new": "Livraison de styles frais"},
+    {"tag": "H1", "original": "L'agence leadsofresh", "new": "L'agence stylsofresh"},
+    {"tag": "H3", "original": "Prêts à vous lancer ? Leadsofresh optimise votre prospection commerciale !", "new": "Prêts à vous lancer ? Stylsofresh optimise votre style !"}
+  ],
+  "buttons": [
+    {"original": "Je commande mes Leads", "new": "Je commande mes Styles"},
+    {"original": "Booster mes Leads", "new": "Booster mes Styles"},
+    {"original": "Parler à un conseiller", "new": "Parler à un conseiller"},
+    {"original": "Boostez vos performances", "new": "Boostez vos performances"},
+    {"original": "Commander des leads", "new": "Commander des styles"},
+    {"original": "C'est parti !", "new": "C'est parti !"}
+  ],
+  "paragraphs": [
+    "Nous intervenons dans de nombreux secteurs d'activités et sur toute la France, la Suisse et la Belgique. Quelle que soit la taille de votre structure, nous vous fournissons les leads de qualité chaque jour qui vous permettront de multiplier vos deals closing.",
+    "Grâce à des actions marketing précises et stratégiquement déployées sur les canaux les plus performants, nous concevons des campagnes uniques et sur mesure, adaptées à votre secteur d'activité et à vos objectifs commerciaux.",
+    "Nous analysons ensemble vos besoins et déterminons des critères de segmentation les plus pertinents, afin de définir avec précision votre marché cible.",
+    "Nous déployons des campagnes multicanales sur les plateformes les plus performantes en créant du contenu premium à forte valeur ajoutée.",
+    "Vous recevez en temps réel des leads frais et qualifiés, issus de nos campagnes actives. Chaque contact est composé de données vérifiées et d'individus ayant manifesté un réel intérêt pour vos produits ou services, afin de maximiser votre taux de conversion.",
+    "Chez Leadsofresh nous ne vendons pas de promesses, mais des objectifs et des résultats concrets sur vos performances commerciales. Boostez votre taux de transformation, votre chiffre d'affaires et votre croissance."
+  ],
+  "sectors": [
+    "Panneaux solaires",
+    "Pompe à chaleur",
+    "Isolation extérieure",
+    "Isolation intérieure",
+    "Chaudière à condensation",
+    "Poêle à granulés",
+    "Assurances",
+    "Mutuelle sénior",
+    "Naturalisation",
+    "Titre de séjour",
+    "Immobilier",
+    "Prime Adapt'",
+    "Défiscalisation",
+    "Ouverture compte bancaire",
+    "Vélo cargo",
+    "LEDs",
+    "Bornes de recharge",
+    "Prothèses auditives"
+  ],
+  "features": [
+    {"title": "Des leads frais, exclusifs et performants", "subtitle": "Des contacts vérifiés, prêts à convertir — livrés en moins de 24h"},
+    {"title": "Un ciblage marketing précis et orienté résultat", "subtitle": "Des campagnes optimisées pour un meilleur taux de transformation"},
+    {"title": "Des stratégies d'acquisition sur mesure", "subtitle": "Créées selon vos objectifs et votre volume de leads souhaité"},
+    {"title": "Un partenaire dédié", "subtitle": "Un interlocuteur unique pour un accompagnement et un suivi personnalisé"}
+  ]
+}

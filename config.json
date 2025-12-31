@@ -1,0 +1,36 @@
+{
+  "project": {
+    "name": "Stylsofresh",
+    "original": "Leadsofresh",
+    "domain": "stylsofresh.com"
+  },
+  "branding": {
+    "original_colors": {
+      "violet_primary": "#6a35ff",
+      "violet_secondary": "#7859d1",
+      "bleu_fonce": "#2d3958",
+      "rose_accent": "#f14a59",
+      "cyan_highlight": "#4ddffd",
+      "fond_clair": "#f8faff",
+      "gris_texte": "#7b88a8",
+      "blanc": "#ffffff"
+    },
+    "new_colors": {
+      "primary": "#0066FF",
+      "secondary": "#00D4AA",
+      "accent": "#FF6B35",
+      "dark": "#1A1A2E",
+      "background": "#F0F7FF",
+      "text": "#1A1A2E",
+      "text_light": "#6B7280",
+      "white": "#FFFFFF"
+    }
+  },
+  "typography": {
+    "font_family": "DM Sans",
+    "font_weights": ["400", "500", "700"],
+    "google_fonts_url": "https://fonts.googleapis.com/css?family=DM+Sans:regular,500,700"
+  },
+  "framework": "Webflow",
+  "css_source": "https://cdn.prod.website-files.com/638e12329cdb6b64d0399924/css/leadsofresh-fr.webflow.shared.a700f1667.css"
+}
