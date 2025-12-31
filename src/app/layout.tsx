@@ -10,9 +10,9 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: 'Stylsofresh - Nettoyage Premium de Sneakers',
-  description: 'Service de nettoyage professionnel pour vos sneakers. Redonnez vie a vos baskets preferees avec Stylsofresh.',
-  keywords: ['nettoyage sneakers', 'cleaning sneakers', 'baskets', 'chaussures', 'premium'],
+  title: 'Stylsofresh - Leads Exclusifs et Qualifiés',
+  description: 'Votre partenaire pour l\'acquisition de leads exclusifs et hautement qualifiés. Plus de 30 secteurs couverts en France, Suisse et Belgique.',
+  keywords: ['leads', 'acquisition', 'leads qualifiés', 'prospection', 'marketing digital', 'B2B'],
 }
 
 export default function RootLayout({
